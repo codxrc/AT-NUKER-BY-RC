@@ -119,11 +119,6 @@ class UIEnhancer:
     "       ╚██████╗ ╚██████╔╝██║   ██║██████╔╝           ",
     "        ╚═════╝  ╚═════╝ ╚═╝   ╚═╝╚═════╝            ",
 ]
-
-
-            f"{Fore.CYAN}{Style.RESET_ALL}",
-            ""
-        ]
         
         # Helper function to strip ANSI codes
         def strip_ansi(text):
